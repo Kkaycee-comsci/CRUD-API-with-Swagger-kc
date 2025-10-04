@@ -1,0 +1,1 @@
+API documentation is important in real projects because it helps developers understand how to use the API correctly. It explains what each part of the API does, what kind of data it needs, and what it gives back.
